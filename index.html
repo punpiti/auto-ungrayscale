@@ -3,6 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E7JT43T05Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      window.dataLayer.push(arguments);
+    }
+    gtag('set', 'page_location', window.location.origin + window.location.pathname);
+    gtag('js', new Date());
+    gtag('config', 'G-E7JT43T05Q', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
+  </script>
   <title>Auto Un-Grayscale</title>
   <meta name="description" content="Auto Un-Grayscale restores normal colors on webpages when heavy grayscale or desaturation filters are detected." />
   <style>
@@ -44,6 +57,7 @@
       <h2>Privacy</h2>
       <p class="muted">
         The extension does not collect, store, or transmit any user data. All logic runs locally in your browser.
+        This website uses Google Analytics to measure visits.
       </p>
 
       <h2>Permissions</h2>
